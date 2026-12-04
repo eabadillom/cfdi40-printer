@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.19.0  -->
+<!-- Created with Jaspersoft Studio version 6.21.3.final using JasperReports Library version 6.21.3-4a3078d20785ebe464f18037d738d12fc98c13cf  -->
 <jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="pagos-v20" pageWidth="572" pageHeight="752" columnWidth="572" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="a5a47b47-788d-47f4-8521-5e5f818a2f13">
 	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="TFD_DA"/>
 	<property name="com.jaspersoft.studio.unit." value="pixel"/>
@@ -99,7 +99,7 @@
 		<band height="95" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<staticText>
-				<reportElement x="6" y="0" width="50" height="10" uuid="ca3713e0-efeb-4d7f-8d80-2ca49f751d23">
+				<reportElement x="6" y="0" width="40" height="10" uuid="ca3713e0-efeb-4d7f-8d80-2ca49f751d23">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				</reportElement>
@@ -109,18 +109,19 @@
 				<text><![CDATA[PAGO]]></text>
 			</staticText>
 			<staticText>
-				<reportElement x="162" y="0" width="29" height="10" uuid="966fbbe9-ccd9-4822-bdf9-0531c460c2fb">
+				<reportElement x="150" y="0" width="50" height="10" uuid="966fbbe9-ccd9-4822-bdf9-0531c460c2fb">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
 				</reportElement>
 				<box leftPadding="0" rightPadding="2"/>
 				<textElement textAlignment="Right">
 					<font size="8"/>
 				</textElement>
-				<text><![CDATA[Fecha]]></text>
+				<text><![CDATA[Fecha Pago]]></text>
 			</staticText>
 			<textField>
-				<reportElement x="191" y="0" width="95" height="10" forecolor="#424242" uuid="ba01c868-b855-4686-8561-2935761ac26a">
+				<reportElement x="200" y="0" width="86" height="10" forecolor="#424242" uuid="ba01c868-b855-4686-8561-2935761ac26a">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				</reportElement>
@@ -149,7 +150,7 @@
 				<textFieldExpression><![CDATA[com.ferbo.cfdi.tools.FormaPagoTool.obtenerLeyendaFormaPago($F{formaDePagoP})]]></textFieldExpression>
 			</textField>
 			<staticText>
-				<reportElement x="56" y="0" width="66" height="10" uuid="558448c9-7da4-4871-9c7b-ac3dfef3a90d">
+				<reportElement x="46" y="0" width="66" height="10" uuid="558448c9-7da4-4871-9c7b-ac3dfef3a90d">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 				</reportElement>
 				<box rightPadding="2"/>
@@ -159,7 +160,7 @@
 				<text><![CDATA[Núm. operación]]></text>
 			</staticText>
 			<textField>
-				<reportElement x="122" y="0" width="40" height="10" forecolor="#424242" uuid="496155a5-fcc5-4fb9-bbcb-830ac492bbcd">
+				<reportElement x="112" y="0" width="38" height="10" forecolor="#424242" uuid="496155a5-fcc5-4fb9-bbcb-830ac492bbcd">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				</reportElement>
